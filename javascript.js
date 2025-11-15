@@ -10,7 +10,7 @@
     .append($img)
     .append($caption);
 
-  // Add lighbox to document
+  // Add lightbox to document
 
   $('body').append($lightbox);
 

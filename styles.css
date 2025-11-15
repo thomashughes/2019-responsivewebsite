@@ -8,11 +8,11 @@ font-family: 'Open Sans', sans-serif;
 
 body{
   height:auto;
-  background-color: #2133122
+  background-color: #2133122;
   padding: 0px;
   margin:0px;
   font-family: 'Open Sans', sans-serif;
-  color:#696969
+  color:#696969;
 }
 
 
@@ -81,7 +81,7 @@ max-height: inherit;
 font-family: 'La Belle Aurore', cursive;
 font-size:5em;
 max-height: inherit;
-color:#696969
+color:#696969;
 }
 
 .carousel-caption-1 p{
@@ -106,7 +106,7 @@ color:#696969
   padding:2px;
   align-items: center;
   color: orange;
-  background-color: red
+  background-color: red;
 }
 
 .navbar a{

@@ -28,7 +28,7 @@
 
       <!-- The slideshow -->
       <div class="carousel-inner">
-        <div id="glasgow "class="carousel-item active">
+        <div id="glasgow" class="carousel-item active">
           <img class="img-fluid" src="IMG\Glasgow\glasgow.JPG" alt="Glasgow">
           <div id="caption1" class="carousel-caption carousel-caption-1">
             <h5>Glasgow</h5>
@@ -44,7 +44,7 @@
           </div>
         </div>
 
-        <div id="exeter "class="carousel-item">
+        <div id="exeter" class="carousel-item">
           <img class="img-fluid" src="IMG\College\Exeter.jpg" alt="Exeter">
           <div id="caption3" class="carousel-caption carousel-caption-1">
             <h5>Exeter</h5>
@@ -114,7 +114,7 @@
         </a>
         <a href="#" target="_self">
           <img class="img-fluid" id="col-2-img" src="IMG\Trek-co\IMAG3215.jpg" alt="A purple elephant moth">
-          <div class="caption">I saw two guys pin a thrid person down, whilst relieving themselves</div>
+          <div class="caption">I saw two guys pin a third person down, whilst relieving themselves</div>
         </a>
       </div>
 
@@ -214,7 +214,7 @@
           <hr>
         </div>
         <div class="current-wrapper">
-          <h3>My current escapde </h3>
+          <h3>My current escapade </h3>
           <img class="img-fluid" src="IMG\CanineCuddles\logo.png">
           <hr>
         </div>
@@ -279,7 +279,7 @@
         <div class="col-md-4">
           <a href="#">
           <img class="img-fluid" src="IMG\Lisbon\IMG_0571.JPG" alt="eye">
-          <h3>Art is litereally everywhere in lisbon</h3>
+          <h3>Art is literally everywhere in lisbon</h3>
         </div>
       </a>
         <div class="col-md-4">
